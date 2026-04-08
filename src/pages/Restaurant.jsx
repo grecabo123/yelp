@@ -76,7 +76,7 @@ function Restaurant({ apiUrl, apiKey }) {
                                                 <div className="col-lg-3 mb-2" key={idx}>
                                                     <Card  title={data.name}>
                                                         <small><b>Address</b></small>
-                                                        <div className="d-flex">
+                                                        <div className="">
                                                             {
                                                                 data.location.display_address.map((adr, id) => {
                                                                     return (
@@ -87,10 +87,17 @@ function Restaurant({ apiUrl, apiKey }) {
                                                                 })
                                                             }
                                                         </div>
+                                                         {/* <small><b>Coordinates</b></small> */}
+                                                        <div className="">
+                                                            <small><b>Lat: </b>{data.coordinates.latitude}</small> <br />
+                                                            <small><b>Long: </b> {data.coordinates.longitude}</small>
+                                                       
+                                                        </div>
                                                         <div className="d-flex  justify-content-between">
                                                             <small><b>Rating</b></small>
                                                             <small>{data.rating}</small>
                                                         </div>
+                                                     
                                                     </Card>
                                                 </div>
                                             )
